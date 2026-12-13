@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BillCraft</title>
+  <meta name="description" content="Official Privacy Policy for the BillCraft Android invoicing, inventory, and backup application." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --navy: #0A192F;
+      --blue: #0D47A1;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 18px 24px;
+    }
+    .nav {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 1.15rem;
+    }
+    .brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-size: 0.94rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover, .nav-links a.active { color: #FFFFFF; }
+    main {
+      max-width: 920px;
+      margin: 32px auto;
+      padding: 0 20px 48px;
+    }
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 1.9rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 1.18rem;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    a { color: var(--blue); }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 22px 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-links a {
+      margin-left: 16px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .doc-card { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="BillCraft Logo" />
+        <span>BillCraft</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <article class="doc-card">
+      <h1>Privacy Policy for BillCraft</h1>
+      <div class="meta">Effective Date: December 13, 2026 &bull; App Package: <code>com.billcraft.invoice</code></div>
+
+      <p>
+        This Privacy Policy explains how <strong>BillCraft</strong> handles your business records, device permissions, and optional cloud backup connections. BillCraft is built as an offline-first invoicing and inventory application—your business data stays under your direct control.
+      </p>
+
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>All business information you create inside BillCraft is stored locally on your Android device's private storage, including:</p>
+      <ul>
+        <li>Business profile details, company logos, digital rubber stamp seals, bank/payment details, and invoice terms.</li>
+        <li>Invoices, quotations, cost estimates, customer names, phone numbers, addresses, item line entries, work photos, and digital signatures.</li>
+        <li>Product catalog items, stock quantities, inward purchase records, and staff issuer details.</li>
+        <li>Selected country, tax preferences, currency settings, language preference, and PDF template layout preferences.</li>
+      </ul>
+      <p>BillCraft does not operate a remote tracking server and does not collect or upload your business records automatically.</p>
+
+      <h2>2. Backup &amp; Google Drive User Data Usage</h2>
+      <p>If you manually choose <strong>Backup on Google Drive</strong> or <strong>Restore from Google Drive</strong> inside Settings &rarr; Backup:</p>
+      <ul>
+        <li><strong>Scopes Requested:</strong> BillCraft requests only <code>https://www.googleapis.com/auth/drive.file</code> (access limited to files and folders created by BillCraft) and <code>https://www.googleapis.com/auth/userinfo.email</code> (to display which Google account is connected).</li>
+        <li><strong>How Data Is Used:</strong> BillCraft creates a ZIP archive of your local BillCraft records and uploads it strictly to a dedicated <strong>BillCraft Backups</strong> folder in your own Google Drive, or lists/downloads those backup ZIPs back to your device when you choose Restore.</li>
+        <li><strong>No Access to Other Drive Files:</strong> BillCraft cannot read, modify, or delete any other personal files or folders in your Google Drive.</li>
+        <li><strong>No Token Leakage &amp; Zero Data Sharing:</strong> Your cloud OAuth tokens remain stored locally on your device only and are excluded from shared, emailed, or exported backup ZIP archives. BillCraft never sells, rents, or uses your Google Drive data for advertising or analytics.</li>
+        <li><strong>Google Limited Use Compliance:</strong> BillCraft's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+      </ul>
+
+      <h2>3. Other Optional Backup Targets (Dropbox, Share, Email, Device)</h2>
+      <ul>
+        <li><strong>Dropbox Backup:</strong> When explicitly connected by you via OAuth 2.0 PKCE, backup ZIP archives are uploaded to or restored from <code>/BillCraft_Backups</code> in your Dropbox account.</li>
+        <li><strong>Share, Email &amp; Device Storage:</strong> Exporting via Share, Email, or Backup on Device occurs only when triggered by you and passes your ZIP archive to the app or folder you select.</li>
+      </ul>
+
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>Camera:</strong> Used solely when you scan product barcodes/QR codes or capture optional work photos inside invoices.</li>
+        <li><strong>Internet &amp; Network State:</strong> Used solely for user-initiated cloud backup/restore (Google Drive or Dropbox) and when opening external share or review links you tap.</li>
+      </ul>
+
+      <h2>5. Data Retention, Revocation &amp; Deletion</h2>
+      <p>
+        You retain complete ownership of your data. You may delete invoices, catalog items, or branding inside the app, clear local app storage in Android Settings, disconnect your Google Drive or Dropbox account at any time inside <strong>Settings &rarr; Backup</strong>, or revoke Google access from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a> page and delete backups directly from your Drive folder.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>BillCraft is a business billing application not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+      <h2>7. Changes to This Policy &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as new features are added, and updates will be posted on this page with an updated effective date. For questions or privacy requests, please contact us through our official project support page at <a href="https://github.com/billcraftme/billcraft/issues" target="_blank" rel="noopener noreferrer">github.com/billcraftme/billcraft</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 BillCraft. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
