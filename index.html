@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BillCraft — Smart Billing, Inventory &amp; Cloud Backup</title>
+  <meta name="description" content="BillCraft is an offline-first global invoicing, quotation, inventory, and backup app for businesses worldwide." />
+  <link rel="icon" type="image/png" href="logo.png" />
+  <style>
+    :root {
+      --navy: #0A192F;
+      --blue: #0D47A1;
+      --accent: #0284C7;
+      --emerald: #059669;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 20px 24px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .nav {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: #CBD5E1;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover { color: #FFFFFF; }
+    .hero {
+      background: linear-gradient(135deg, #0A192F 0%, #0D47A1 100%);
+      color: #FFFFFF;
+      padding: 64px 24px;
+    }
+    .hero-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.16);
+      color: #7DD3FC;
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 14px 0;
+      font-size: clamp(1.8rem, 3.6vw, 2.75rem);
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0;
+      color: #E2E8F0;
+      font-size: 1.05rem;
+      max-width: 640px;
+    }
+    .hero-icon {
+      width: 124px;
+      height: 124px;
+      border-radius: 28px;
+      border: 2px solid rgba(255,255,255,0.2);
+    }
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+    .section-title {
+      font-size: 1.45rem;
+      margin: 0 0 8px 0;
+    }
+    .section-subtitle {
+      color: var(--muted);
+      margin: 0 0 28px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .card h3 {
+      margin: 0 0 8px 0;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+    .info-box {
+      margin-top: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .info-box h2 {
+      margin: 0 0 10px 0;
+      font-size: 1.2rem;
+    }
+    .info-box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .footer-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-links a {
+      color: var(--blue);
+      text-decoration: none;
+      margin-left: 16px;
+      font-weight: 500;
+    }
+    .footer-links a:hover { text-decoration: underline; }
+    @media (max-width: 680px) {
+      .hero-inner { grid-template-columns: 1fr; }
+      .hero-icon { width: 88px; height: 88px; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="BillCraft Logo" />
+        <span>BillCraft</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#google-drive">Cloud Backup</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge">ANDROID INVOICE &amp; BILLING SUITE</div>
+        <h1>BillCraft — Professional Invoices, Inventory &amp; Cloud Backup</h1>
+        <p>
+          Create polished bills, quotations, and cost estimates offline in seconds. Designed for businesses worldwide with customizable A4 PDF templates, barcode scanning, daily ledgers, and user-controlled cloud backups.
+        </p>
+      </div>
+      <img class="hero-icon" src="logo.png" alt="BillCraft App Icon" />
+    </div>
+  </section>
+
+  <main>
+    <h2 class="section-title" id="features">Core Capabilities</h2>
+    <p class="section-subtitle">Everything a modern small or growing business needs on Android.</p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Bills, Quotations &amp; Estimates</h3>
+        <p>Generate invoices, proposals, and estimates with instant A4 PDF export, payment tracking, and one-tap sharing.</p>
+      </div>
+      <div class="card">
+        <h3>100+ Custom PDF Templates</h3>
+        <p>Customize accent palettes, B&amp;W print modes, company headers, logos, digital rubber stamp seals, and bank QR details.</p>
+      </div>
+      <div class="card">
+        <h3>Barcode Catalog &amp; Stock Ledger</h3>
+        <p>Manage inventory levels, scan product barcodes via camera, track inward stock purchases, and export PDF/Excel ledgers.</p>
+      </div>
+      <div class="card">
+        <h3>Worldwide Taxes &amp; 24 Languages</h3>
+        <p>Adapt automatically to country tax labels (GST, VAT, Sales Tax), native currency symbols, and 24 supported languages.</p>
+      </div>
+    </div>
+
+    <div class="info-box" id="google-drive">
+      <h2>User-Controlled Backup &amp; Google Drive Sync</h2>
+      <p>
+        BillCraft stores your business records locally on your device. When you choose <strong>Backup on Google Drive</strong>, BillCraft uses OAuth 2.0 with the minimal <code>drive.file</code> scope solely to save and restore your own complete ZIP backup archive inside a dedicated <strong>BillCraft Backups</strong> folder in your Google Drive. BillCraft never reads, modifies, or shares any other files in your Drive.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 BillCraft. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
